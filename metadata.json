@@ -1,0 +1,6 @@
+{
+  "name": "Thanh Studio",
+  "description": "Nền tảng tạo video nhảy múa và sáng tạo nội dung AI chuyên nghiệp với độ dài không giới hạn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
